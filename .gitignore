@@ -1,0 +1,7 @@
+# useless files
+.qmlls.ini
+reference_file.qml
+myjs.js
+
+# reference stuff
+ref-rice/
