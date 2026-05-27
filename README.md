@@ -1,6 +1,6 @@
 # Fawl Quickshell Config
 
-My personal Quickshell config for my Arch Linux and Hyprland setup...
+My personal Quickshell bar for testing purposes
 
 # Dependencies:
 ## Fonts
@@ -15,4 +15,3 @@ My personal Quickshell config for my Arch Linux and Hyprland setup...
 
 # Extra stuff
 I lowkey suck at this language lol <br>
-The colors are dookie rn because I just want to create the functionality first and style it later on.
